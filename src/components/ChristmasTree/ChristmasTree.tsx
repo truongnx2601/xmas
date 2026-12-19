@@ -746,7 +746,7 @@ export default function ChristmasTree() {
         <h1>Merry Christmas</h1>
 
         <p>
-          Merry Christmas, love. Thank you for turning ordinary days into warmth and making everywhere feel like home
+          Wishing you guys a Merry Christmas! May next year bring us endless laughs and the same chaotic energy.
         </p>
       </div>
 
